@@ -1,0 +1,7 @@
+faiss-cpu>=1.9
+sentence-transformers>=3.0
+fastapi>=0.115
+uvicorn>=0.30
+openai>=1.40
+anthropic>=0.39
+pytest>=8.0
